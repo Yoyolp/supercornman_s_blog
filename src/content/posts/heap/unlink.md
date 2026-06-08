@@ -1,7 +1,7 @@
 ---
 title: unlink
 published: 2026-05-27
-description: "unlink"
+description: "heap - unlink 原理例题"
 tags: ["ctfwp", "heap"]
 category: ctf
 draft: false
