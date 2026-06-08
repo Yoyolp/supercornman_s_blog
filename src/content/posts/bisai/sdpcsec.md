@@ -4,7 +4,7 @@ published: 2026-06-08
 description: "第四届黄河流域公安院校网络空间安全技能挑战赛部分wp"
 tags: ["ctfwp", "heap"]
 category: ctf
-draft: true
+draft: false
 ---
 
 第四届黄河流域公安院校网络空间安全技能挑战赛部分wp

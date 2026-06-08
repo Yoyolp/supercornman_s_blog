@@ -1,10 +1,10 @@
 ---
-title: Off by xxx
+title: OffByxxx
 published: 2026-06-04
 description: "Off by one & off by null(施工中) ... "
 tags: ["ctfwp", "heap"]
 category: ctf
-draft: true
+draft: false
 ---
 
 aaaaaaaaaaa
