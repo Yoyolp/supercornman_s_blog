@@ -6,6 +6,9 @@ tags: ["ctfwp", "heap"]
 category: ctf
 draft: false
 ---
+
+heap - unlink 原理例题
+
 ## 什么是 unlink
 
 * **Glibc** 会倾向于把两个不需要的内存空间合并，来避免碎片化内存
