@@ -2,7 +2,7 @@
 title: Haskell
 published: 2026-08-24
 description: "Haskell 的一些笔记"
-tags: ["rust"]
+tags: ["haskell"]
 category: language
 draft: false
 ---
