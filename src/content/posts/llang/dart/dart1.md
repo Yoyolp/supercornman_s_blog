@@ -11,7 +11,6 @@ draft: true
 > Dart 是 Google 开发的一门现代化编程语言，主要用于构建高性能、跨平台的应用程序。
 > Dart 支持面向对象、函数式编程等多种编程范式，可以运行在浏览器、服务器、移动端以及桌面平台。
 > Dart 是 Flutter 框架的核心语言，通过 Dart 可以快速开发 Android、iOS、Web 和桌面应用。
-> 本教程基于 Dart 3.x 版本测试，适合零基础开发者学习 Dart 编程。
 
 ## Flutter 与 Dart
 
